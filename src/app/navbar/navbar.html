@@ -1,0 +1,8 @@
+<nav class="navbar">
+  @for (p of pages; track p) {
+    <button [class.actif]="pageActive() == p" (click)="choisir(p)">
+      {{ p }}
+    </button>
+  }
+  <span class="compteur">Mes réservations : {{ booking.nombre() }}</span>
+</nav>

@@ -1,0 +1,60 @@
+.accueil {
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  background-color: #f5f7fb;
+}
+
+.carte {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  max-width: 500px;
+}
+
+h1 {
+  color: #1e2a4a;
+  margin-top: 0;
+}
+
+.sous-titre {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.formulaire {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Bouton grisé quand il est désactivé */
+button:disabled {
+  background-color: #a5b4d4;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 20px;
+  color: #2563eb;
+  font-weight: bold;
+}

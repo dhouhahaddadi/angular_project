@@ -1,0 +1,16 @@
+.liste {
+  display: flex;
+  gap: 15px;
+}
+
+.carte {
+  flex: 1;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.carte.selectionnee {
+  border-color: #2563eb;
+}

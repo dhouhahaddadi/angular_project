@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  gap: 10px;
+  padding: 10px 30px;
+  background-color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar button {
+  border: none;
+  background: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #1e2a4a;
+  cursor: pointer;
+}
+
+/* Au survol de la souris */
+.navbar button:hover {
+  background-color: #e8f0fe;
+}
+
+/* Le lien de la page active */
+.navbar button.actif {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Le compteur, poussé à droite */
+.compteur {
+  margin-left: auto;
+  align-self: center;
+  font-weight: bold;
+  color: #2563eb;
+}

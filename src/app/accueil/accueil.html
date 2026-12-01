@@ -1,0 +1,23 @@
+<!-- La navbar est un composant enfant, appelé par son sélecteur -->
+<app-navbar></app-navbar>
+
+<section class="accueil">
+  <div class="carte">
+    <!-- Interpolation -->
+    <h1>{{ titre() }}</h1>
+    <p class="sous-titre">Découvrez les conférences à venir et inscrivez-vous en un clic.</p>
+
+    <div class="formulaire">
+      <!-- Two-way data binding -->
+      <input placeholder="Entrez votre nom" [(ngModel)]="nom">
+
+      <!-- Event binding + Property binding -->
+      <button (click)="entrer()" [disabled]="nom() == ''">Entrer</button>
+    </div>
+
+    <!-- Nouvelle syntaxe @if -->
+    @if (afficherMessage()) {
+      <p class="message">Bonjour {{ nom() }}, ravi de vous voir !</p>
+    }
+  </div>
+</section>
