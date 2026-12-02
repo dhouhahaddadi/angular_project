@@ -1,0 +1,9 @@
+.inscription {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 24px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}

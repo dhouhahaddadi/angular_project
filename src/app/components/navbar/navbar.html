@@ -1,0 +1,18 @@
+<nav class="navbar">
+  <!-- Ancienne version : des boutons qui changeaient seulement un signal -->
+  <!--
+  @for (p of pages; track p) {
+    <button [class.actif]="pageActive() == p" (click)="choisir(p)">
+      {{ p }}
+    </button>
+  }
+  -->
+
+  <!-- routerLink : change de page sans recharger -->
+  <!-- routerLinkActive : ajoute la classe "actif" au lien de la page affichée -->
+  <a routerLink="/accueil" routerLinkActive="actif">Accueil</a>
+  <a routerLink="/conferences" routerLinkActive="actif">Conférences</a>
+  <a routerLink="/admin" routerLinkActive="actif">Admin</a>
+
+  <span class="compteur">Mes réservations : {{ booking.nombre() }}</span>
+</nav>

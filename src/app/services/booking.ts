@@ -12,10 +12,17 @@ export class BookingService {
   // Le nombre de réservations, recalculé automatiquement
   nombre = computed(() => this.reservations().length);
 
+  // Ancienne version : le service vérifiait les places et ajoutait le participant
+  // reserver(c: Conference) {
+  //   if (c.nbParticipants < c.maxParticipants) {
+  //     c.nbParticipants++;
+  //     this.reservations.update(liste => [...liste, c.id]);
+  //   }
+  // }
+
+  // Nouvelle version : le service enregistre seulement la réservation.
+  // La vérification est faite par le fils, et les places sont mises à jour par Home.
   reserver(c: Conference) {
-    if (c.nbParticipants < c.maxParticipants) {
-      c.nbParticipants++;
-      this.reservations.update(liste => [...liste, c.id]);
-    }
+    this.reservations.update(liste => [...liste, c.id]);
   }
 }

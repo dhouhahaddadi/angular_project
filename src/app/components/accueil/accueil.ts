@@ -1,10 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Navbar } from '../navbar/navbar';
+// Ancienne version : la navbar était affichée dans l'accueil
+// import { Navbar } from '../navbar/navbar';
 
 @Component({
   selector: 'app-accueil',
-  imports: [FormsModule, Navbar],
+  // Ancienne version : imports: [FormsModule, Navbar],
+  imports: [FormsModule],
   templateUrl: './accueil.html',
   styleUrl: './accueil.css',
 })

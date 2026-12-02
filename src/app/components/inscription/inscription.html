@@ -1,0 +1,10 @@
+<section class="inscription">
+  @if (conference(); as c) {
+    <h2>✅ Inscription réussie à {{ c.title }}</h2>
+    <p>Il reste {{ c.maxParticipants - c.nbParticipants }} places.</p>
+  } @else {
+    <p>Conférence introuvable.</p>
+  }
+
+  <a routerLink="/conferences">← Retour aux conférences</a>
+</section>

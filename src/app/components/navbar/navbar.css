@@ -6,7 +6,7 @@
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
-.navbar button {
+.navbar a {
   border: none;
   background: none;
   padding: 8px 14px;
@@ -14,15 +14,16 @@
   font-weight: bold;
   color: #1e2a4a;
   cursor: pointer;
+  text-decoration: none;
 }
 
 /* Au survol de la souris */
-.navbar button:hover {
+.navbar a:hover {
   background-color: #e8f0fe;
 }
 
 /* Le lien de la page active */
-.navbar button.actif {
+.navbar a.actif {
   background-color: #2563eb;
   color: white;
 }

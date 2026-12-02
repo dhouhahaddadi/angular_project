@@ -13,15 +13,24 @@
         <h3>{{ c.title }}</h3>
         <p><b>Date :</b> {{ c.date }}</p>
         <p><b>Lieu :</b> {{ c.place }}</p>
-        <p><b>Places restantes :</b> {{ placesRestantes(i) }}</p>
-        <button [style.background-color]="couleur(i)" (click)="inscrire(i)">S'inscrire</button>
+        <!-- Ancienne version : placesRestantes() est maintenant dans le fils -->
+        <!-- <p><b>Places restantes :</b> {{ placesRestantes(i) }}</p> -->
+        <p><b>Places restantes :</b> {{ c.maxParticipants - c.nbParticipants }}</p>
+        <!-- Ancienne version : bouton d'inscription sur chaque carte -->
+        <!-- <button [style.background-color]="couleur(i)" (click)="inscrire(i)">S'inscrire</button> -->
       </div>
     }
   }
 </div>
 
 <!-- Le composant fils -->
+<!-- Ancienne version : (inscription)="mettreAJourPlaces(selection())" -->
 <app-conference-details
   [conference]="conferences[selection()]"
-  (inscription)="inscrire(selection())">
+  (inscription)="afficherConfirmation($event)">
 </app-conference-details>
+
+<!-- Le message envoyé grâce à l'output du fils -->
+@if (message() != '') {
+  <p class="message">{{ message() }}</p>
+}

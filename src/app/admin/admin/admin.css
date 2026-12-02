@@ -1,0 +1,17 @@
+.admin {
+  padding: 20px 30px;
+}
+
+nav a {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: #1e2a4a;
+  text-decoration: none;
+}
+
+/* Le lien de la page enfant affichée */
+nav a.actif {
+  background-color: #e8f0fe;
+  font-weight: bold;
+}

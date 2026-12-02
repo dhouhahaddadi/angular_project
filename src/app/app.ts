@@ -1,10 +1,14 @@
 import { Component, signal } from '@angular/core';
-import { Home } from './home/home';
-import { Accueil } from './accueil/accueil';
+import { RouterOutlet } from '@angular/router';
+import { Navbar } from './components/navbar/navbar';
+// Ancienne version : Home et Accueil étaient affichés directement par App
+// import { Home } from './components/home/home';
+// import { Accueil } from './components/accueil/accueil';
 
 @Component({
   selector: 'app-root',
-  imports: [Home, Accueil],
+  // Ancienne version : imports: [Home, Accueil],
+  imports: [RouterOutlet, Navbar],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

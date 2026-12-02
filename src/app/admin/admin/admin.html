@@ -1,0 +1,12 @@
+<div class="admin">
+  <h1>Espace administrateur</h1>
+
+  <!-- Liens relatifs : "dashboard" donne /admin/dashboard -->
+  <nav>
+    <a routerLink="dashboard" routerLinkActive="actif">Dashboard</a>
+    <a routerLink="ajouter" routerLinkActive="actif">Ajouter conférence</a>
+  </nav>
+
+  <!-- Ici s'affichent les routes enfants (Dashboard ou Ajouter) -->
+  <router-outlet></router-outlet>
+</div>

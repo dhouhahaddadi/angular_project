@@ -14,3 +14,9 @@
 .carte.selectionnee {
   border-color: #2563eb;
 }
+
+/* Message de confirmation après une inscription */
+.message {
+  color: green;
+  font-weight: bold;
+}
